@@ -49,7 +49,7 @@ int main()
     cout<<"Best Threshold="<<bestThreshold<<endl;
     cout<<"    Max Var   ="<<maxVar<<endl;
 
-    //找到阈值二值化图片
+    //用最好的阈值 二值化图片
     for(int i=0;i<image_gray.rows;i++)
         for(int j=0;j<image_gray.cols;j++)
             if(image_gray.ptr<uchar>(i)[j]<bestThreshold) image_gray.ptr<uchar>(i)[j]=0;
