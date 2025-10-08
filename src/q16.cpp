@@ -6,6 +6,7 @@ using namespace cv;
 int main()
 {
     Mat image=imread("../data/input_600_400.png");
+    cvtColor(image,image,COLOR_BGR2GRAY);
     Mat output1,output2;
     Mat kernel_y=(Mat_<char>(3,3)<<-1,-1,-1,0,0,0,1,1,1);
     Mat kernel_x=(Mat_<char>(3,3)<<-1,0,1,-1,0,1,-1,0,1);

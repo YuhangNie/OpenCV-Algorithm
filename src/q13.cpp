@@ -13,6 +13,7 @@ int compare(const void *x, const void *y)
 int main()
 {
     Mat image = imread("../data/input_600_400.png");
+    cvtColor(image,image,COLOR_BGR2GRAY);
     maxMinFilter(image, 1);
     imwrite("../data/q13.png", image);
     return 0;

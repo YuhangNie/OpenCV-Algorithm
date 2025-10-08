@@ -4,12 +4,13 @@ project(task5)
 
 
 find_package(OpenCV REQUIRED)
-set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(EXECUTABLE_OUTPUT_PATH ${CMAKE_CURRENT_SOURCE_DIR}/bin)
 
 link_libraries(${OpenCV_LIBS})
 
+add_executable(getImage src/getImage.cpp)
 add_executable(q1 src/q1.cpp)
 add_executable(q2 src/q2.cpp)
 add_executable(q3 src/q3.cpp)
@@ -28,3 +29,7 @@ add_executable(q15 src/q15.cpp)
 add_executable(test src/test.cpp)
 add_executable(q16 src/q16.cpp)
 add_executable(q17 src/q17.cpp)
+add_executable(q19 src/q19.cpp)
+add_executable(q21 src/q21.cpp)
+add_executable(q23 src/q23.cpp)
+add_executable(q25 src/q25.cpp)
