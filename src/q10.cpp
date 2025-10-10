@@ -12,7 +12,7 @@ int compare(void const *x, void const *y)
 void medianFilter(Mat image, int K);
 int main()
 {
-    Mat image = imread("/Users/dawn/CS/Code/Project-opencv/data/intput_noise_600_400.png");
+    Mat image = imread("../data/intput_noise_600_400.png");
     if (image.empty())
     {
         cout << "Could not load image..." << endl;

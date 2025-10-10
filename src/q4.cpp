@@ -5,7 +5,7 @@ using namespace cv;
 
 int main()
 {
-    Mat image = imread("/Users/dawn/CS/Code/Project-opencv/data/input_600_400.png");
+    Mat image = imread("../data/input_600_400.png");
     //转为灰度图
     Mat image_gray(image.rows, image.cols, CV_8UC1);
     for (int i = 0; i < image.rows; i++)
@@ -54,6 +54,6 @@ int main()
         for(int j=0;j<image_gray.cols;j++)
             if(image_gray.ptr<uchar>(i)[j]<bestThreshold) image_gray.ptr<uchar>(i)[j]=0;
             else image_gray.ptr<uchar>(i)[j]=255;
-    imwrite("/Users/dawn/CS/Code/Project-opencv/data/q4.png",image_gray);
+    imwrite("../data/q4.png",image_gray);
     return 0;
 }

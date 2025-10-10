@@ -36,7 +36,7 @@ The compiled executables are placed in the `bin/` directory at the project root.
 ./bin/q23     # Advanced histogram processing
 
 # Or run from anywhere with full path
-/Users/dawn/CS/Code/Project-opencv/bin/q9
+../bin/q9
 ```
 
 Input images are located in `data/` and processed outputs are written back to the same directory.

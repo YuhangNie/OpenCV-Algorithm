@@ -5,7 +5,7 @@ using namespace cv;
 
 int main()
 {
-    Mat image = imread("/Users/dawn/CS/Code/Project-opencv/data/input_600_400.png");
+    Mat image = imread("../data/input_600_400.png");
     for (int i = 0; i < image.rows; i++)
         for (int j = 0; j < image.cols; j++)
         {
@@ -14,6 +14,6 @@ int main()
             point[0] = point[2];
             point[2] = temp;
         }
-    imwrite("/Users/dawn/CS/Code/Project-opencv/data/q1.png", image);
+    imwrite("../data/q1.png", image);
     return 0;
 }

@@ -9,7 +9,7 @@ double **GetGaussianKernel(double sigma, int domain = 3);
 void convolution(Mat image, double **GaussianKernel, int K);
 int main()
 {
-    Mat image = imread("/Users/dawn/CS/Code/Project-opencv/data/input_600_400.png");
+    Mat image = imread("../data/input_600_400.png");
     if (image.empty())
     {
         cout << "Could not load image..." << endl;
@@ -25,7 +25,7 @@ int main()
     }
     cout << endl;
     convolution(image, arr, static_cast<int>(sigma * 3));
-    imwrite("/Users/dawn/CS/Code/Project-opencv/data/q9.png", image);
+    imwrite("../data/q9.png", image);
 
     // 释放内存
     for (int i = 0; i < 2 * static_cast<int>(sigma * 3) + 1; i++)

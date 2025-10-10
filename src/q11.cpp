@@ -6,7 +6,7 @@ using namespace cv;
 void meanFilter(Mat image,int K);
 int main()
 {
-    Mat image=imread("/Users/dawn/CS/Code/Project-opencv/data/input_600_400.png");
+    Mat image=imread("../data/input_600_400.png");
     meanFilter(image,2);
     imwrite("../data/q11.png",image);
     return 0;
